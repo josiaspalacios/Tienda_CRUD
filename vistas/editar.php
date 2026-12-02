@@ -46,6 +46,10 @@
     <input type="text" id="categoria" name="categoria">
     <br><br>
 
+    <button type="submit">Actualizar</button>
+
+    <a href="../index.php">Cancelar</a>
+
 </form>
 
     </main>
