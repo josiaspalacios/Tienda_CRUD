@@ -8,8 +8,21 @@
 </head>
 <body>
 
-    <h1>Gestión de productos</h1>
-    <p>Sistema de administración de productos</p>
+   <header>
+        <h1>Tienda CRUD</h1>
+
+        <nav>
+            <a href="index.php">Inicio</a>
+            <a href="vistas/crear.php">Registrar producto</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    <main>
+        <h2>Gestión de productos</h2>
+        <p>Sistema de administración de productos</p>
+    </main>
 
 </body>
 </html>
