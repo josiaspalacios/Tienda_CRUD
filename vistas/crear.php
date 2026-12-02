@@ -44,6 +44,10 @@
     <input type="text" id="categoria" name="categoria">
     <br><br>
 
+    <button type="submit">Guardar</button>
+
+    <a href="../index.php">Cancelar</a>
+
 </form>
 
     </main>
