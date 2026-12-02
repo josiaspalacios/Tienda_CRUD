@@ -25,6 +25,19 @@
 
 <h2>Listado de productos</h2>
 
+<form action="index.php" method="GET">
+    <label for="buscar">Buscar producto:</label>
+
+    <input type="search" id="buscar" name="buscar"
+           placeholder="Nombre del producto">
+
+    <button type="submit">Buscar</button>
+    <a href="index.php">Limpiar</a>
+</form>
+
+<br>
+
+
 <table border="1">
     <thead>
         <tr>
