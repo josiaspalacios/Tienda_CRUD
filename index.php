@@ -68,7 +68,7 @@
             <td>150000</td>
             <td>15</td>
             <td>Periféricos</td>
-            <td>
+
 <td>
     <a href="vistas/editar.php?id=1">Editar</a>
 
@@ -77,7 +77,7 @@
         <button type="submit" disabled>Eliminar</button>
     </form>
 </td>
-</td>
+  
         </tr>
     </tbody>
 </table>
