@@ -23,6 +23,15 @@
         <h2>Gestión de productos</h2>
         <p>Sistema de administración de productos</p>
 
+<div id="mensaje-exito" role="status" hidden>
+    <p>Operación realizada correctamente.</p>
+</div>
+
+<div id="mensaje-error" role="alert" hidden>
+    <p>Ocurrió un error al realizar la operación.</p>
+</div>
+
+
 <h2>Listado de productos</h2>
 
 <form action="index.php" method="GET">
