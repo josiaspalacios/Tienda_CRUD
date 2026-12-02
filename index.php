@@ -22,6 +22,35 @@
     <main>
         <h2>Gestión de productos</h2>
         <p>Sistema de administración de productos</p>
+
+<h2>Listado de productos</h2>
+
+<table border="1">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Nombre</th>
+            <th>Descripción</th>
+            <th>Precio</th>
+            <th>Cantidad</th>
+            <th>Categoría</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <td>1</td>
+            <td>Teclado Mecánico RGB</td>
+            <td>Teclado con switches azules</td>
+            <td>150000</td>
+            <td>15</td>
+            <td>Periféricos</td>
+            <td></td>
+        </tr>
+    </tbody>
+</table>
+
     </main>
 
 </body>
